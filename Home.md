@@ -1,5 +1,5 @@
 ## Progress bar
-This is pure JavaScript Progress bar
+This is pure JavaScript Progress bar and very Easy to customization.
 ## Three types of Progress bar in here
 * Plain color
 * Linear gradient
