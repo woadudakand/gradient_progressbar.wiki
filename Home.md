@@ -5,5 +5,5 @@ This is pure JavaScript Progress bar and very Easy to customization.
 * Linear gradient
 * Radial gradient
 ## installation 
-Add only a script file in your html page
+### Add only a script file in your html page
 `<script src='script.js'></script>`
