@@ -7,3 +7,16 @@ This is pure JavaScript Progress bar and very Easy to customization.
 ## installation 
 ### Add only a script file in your html page
 `<script src='script.js'></script>`
+### Add this css in your style sheet
+`
+svg {
+     width: 300px;
+     display: block;
+     transform: rotate(-90deg);
+     float: left;
+}
+svg text{
+          transform: rotate(90deg);
+          transform-origin: 50% 50%;
+ }      
+`
