@@ -40,16 +40,30 @@ This script fore plain color
 > `</script>`
 ***
 ### You can change Plain color to linear gradient use this
-`> gradient            : 'linear',`
-`>                 gradColor           : [`
-`>                                         {`
-`>                                             offset: "0%",`
-`>                                             stopColor : '#6b0404',`
-`>                                             stopOpacity : '1'`
-`>                                         },`
-`>                                         {`
-`>                                             offset: "40%",`
-`>                                             stopColor : 'red',`
-`>                                             stopOpacity : '1'`
-`>                                         }`
-`>                                         ]`
+> `gradient : 'linear',`
+> `gradColor: [`
+>              `{`
+>                `offset: "0%",`
+>                `stopColor : '#6b0404',`
+>                `stopOpacity : '1'`
+>              `},`
+>              `{`
+>                `offset: "40%",`
+>                `stopColor : 'red',`
+>                `stopOpacity : '1'`
+>              `}`
+              ]
+### You can also change Plain color to radial gradient use this
+> `gradient : 'radial',`
+> `gradColor: [`
+>              `{`
+>                `offset: "0%",`
+>                `stopColor : '#6b0404',`
+>                `stopOpacity : '1'`
+>              `},`
+>              `{`
+>                `offset: "40%",`
+>                `stopColor : 'red',`
+>                `stopOpacity : '1'`
+>              `}`
+              ]
