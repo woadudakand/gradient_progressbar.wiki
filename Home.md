@@ -38,3 +38,5 @@ This script fore plain color
 >                 `parcent             : '50'                `
 >             `});       `
 > `</script>`
+***
+
