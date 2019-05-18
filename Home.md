@@ -21,5 +21,6 @@ svg text{
  }      
 `
 ### Add this markup in your markup sheet
-`<html>`
-`</html>`
+`<div id="progresbar"></div>     `
+`<div id="progresbar2"></div>`
+`<div id="progresbar3"></div>`
