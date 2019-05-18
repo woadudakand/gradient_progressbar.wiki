@@ -27,8 +27,9 @@ This script fore plain color
 ***
 
 `
-><script>
-           >  progressbar('#progresbar3', {
+> <script>
+>  progressbar('#progresbar3',
+> {
 >                 backStrokeColor     : '#eee',
 >                 backFillColor       : 'none',
 >                 backStrokeWidth     : '4',                               
