@@ -26,18 +26,19 @@ svg text{
 This script fore plain color
 ***
 
-`<script>
-            progressbar('#progresbar3', {
-                backStrokeColor     : '#eee',
-                backFillColor       : 'none',
-                backStrokeWidth     : '4',                               
-                radius              : '30',               
-                frontStrokeColor    : '#ffcdc2',
-                frontStrokeWidth    : '6',
-                frontFillColor      : 'none',
-                strokeLineCap       : 'round',                
-                parcent             : '50'                
-            }); 
-</script>
 `
-> fafdf
+><script>
+           >  progressbar('#progresbar3', {
+>                 backStrokeColor     : '#eee',
+>                 backFillColor       : 'none',
+>                 backStrokeWidth     : '4',                               
+>                 radius              : '30',               
+>                 frontStrokeColor    : '#ffcdc2',
+>                 frontStrokeWidth    : '6',
+>                 frontFillColor      : 'none',
+>                 strokeLineCap       : 'round',                
+>                 parcent             : '50'                
+>             }); 
+> </script>
+`
+
