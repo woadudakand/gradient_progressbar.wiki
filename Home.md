@@ -20,3 +20,6 @@ svg text{
           transform-origin: 50% 50%;
  }      
 `
+### Add this markup in your markup sheet
+`<html>`
+`</html>`
