@@ -21,6 +21,23 @@ svg text{
  }      
 `
 ### Add this markup in your markup sheet
-`<div id="progresbar"></div>     `
-`<div id="progresbar2"></div>`
-`<div id="progresbar3"></div>`
+`<div id="progresbar"></div> `
+### Also add this script in your script file
+This script fore plain color
+***
+
+`<script>
+            progressbar('#progresbar3', {
+                backStrokeColor     : '#eee',
+                backFillColor       : 'none',
+                backStrokeWidth     : '4',                               
+                radius              : '30',               
+                frontStrokeColor    : '#ffcdc2',
+                frontStrokeWidth    : '6',
+                frontFillColor      : 'none',
+                strokeLineCap       : 'round',                
+                parcent             : '50'                
+            }); 
+</script>
+`
+
